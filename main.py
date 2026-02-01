@@ -19,10 +19,12 @@ def main():
                 return
         screen.fill("black")
 
+        dt = clock.tick(60) / 1000
+        player.update(dt)
         player.draw(screen)
 
         pygame.display.flip()
-        dt = clock.tick(60) / 1000
+        
 
     version = pygame.version.ver
     screen_height = SCREEN_HEIGHT
